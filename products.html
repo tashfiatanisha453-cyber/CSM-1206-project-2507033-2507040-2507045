@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>FoodPedia | Products</title>
+
+    <link rel="shortcut icon" type="image/jpg" href="c:\Users\nafis\OneDrive\Attachments\download (1).jpg">
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 0;
+        }
+
+        header {
+            background-color:orange;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .menu {
+            background-color: darkorange;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .title {
+            text-align: center;
+            color: darkorange;
+            margin-top: 30px;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        table {
+            width: 85%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid orange;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: orange;
+            color: white;
+        }
+
+        tr:nth-child(even) {
+            background-color: white;
+        }
+
+        button {
+            background-color: orange;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+        }
+
+        button:hover {
+            background-color: darkorange;
+        }
+
+        .details {
+            width: 70%;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid orange;
+            text-align: center;
+        }
+
+        form {
+            width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid orange;
+            text-align: center;
+        }
+
+        input {
+            padding: 8px;
+            margin: 8px;
+        }
+
+        footer {
+            background-color: orange;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🍏 FoodPedia</h1>
+
+    <p>Food Products & Nutrition</p>
+
+</header>
+
+
+<p class="menu">
+
+    <a href="index.html">Home</a> |
+
+    
+
+    <a href="login.html">Login</a> |
+
+    <a href="feedback.html">Feedback</a> |
+
+    <a href="about.html">About Us</a>
+
+</p>
+
+
+<h2 class="title">Food Products</h2>
+
+<p class="center">
+
+    Explore different foods and their nutritional information.
+
+</p>
+
+
+<table>
+
+    <tr>
+
+        <th>Food</th>
+
+        <th>Picture</th>
+
+        <th>Description</th>
+
+        <th>Details</th>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Apple</td>
+ 
+        <td>
+            <img src="C:\Users\nafis\OneDrive\Desktop\project\16\Images\apple.jpg" width="100">
+        </td>
+
+        <td>Rich in fiber and vitamins.</td>
+
+        <td>
+            <button onclick="showDetails('apple')">
+                View Details
+            </button>
+        </td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Banana</td>
+
+        <td>
+            <img src="./Images/banana.jpg" width="100">
+        </td>
+
+        <td>Good source of potassium and energy.</td>
+
+        <td>
+            <button onclick="showDetails('banana')">
+                View Details
+            </button>
+        </td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Milk</td>
+
+        <td>
+            <img src="./Images/milk.jpg" width="100">
+        </td>
+
+        <td>Rich in calcium and protein.</td>
+
+        <td>
+            <button onclick="showDetails('milk')">
+                View Details
+            </button>
+        </td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Egg</td>
+
+        <td>
+            <img src="./Images/egg.jpg" width="100">
+        </td>
+
+        <td>Good source of high-quality protein.</td>
+
+        <td>
+            <button onclick="showDetails('egg')">
+                View Details
+            </button>
+        </td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Rice</td>
+
+        <td>
+            <img src="./Images/rice.jpg" width="100">
+        </td>
+
+        <td>Main source of carbohydrates.</td>
+
+        <td>
+            <button onclick="showDetails('rice')">
+                View Details
+            </button>
+        </td>
+
+    </tr>
+
+</table>
+
+
+<h2 class="title">Food Details</h2>
+
+<p id="foodDetails" class="details">
+
+    Click "View Details" to see nutritional information.
+
+</p>
+
+
+<h2 class="title">Nutrition Information</h2>
+
+
+<table>
+
+    <tr>
+
+        <th>Food</th>
+
+        <th>Carbohydrate</th>
+
+        <th>Protein</th>
+
+        <th>Fat</th>
+
+        <th>Moisture</th>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Apple</td>
+        <td>14%</td>
+        <td>0.3%</td>
+        <td>0.2%</td>
+        <td>86%</td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Banana</td>
+        <td>23%</td>
+        <td>1.1%</td>
+        <td>0.3%</td>
+        <td>75%</td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Milk</td>
+        <td>5%</td>
+        <td>3.2%</td>
+        <td>3.3%</td>
+        <td>88%</td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Egg</td>
+        <td>1%</td>
+        <td>13%</td>
+        <td>11%</td>
+        <td>76%</td>
+
+    </tr>
+
+
+    <tr>
+
+        <td>Rice</td>
+        <td>28%</td>
+        <td>2.7%</td>
+        <td>0.3%</td>
+        <td>68%</td>
+
+    </tr>
+
+</table>
+
+
+<h2 class="title">Calorie Calculator</h2>
+
+<form>
+
+    <p>Enter nutrient amounts in grams.</p>
+
+
+    <label>Carbohydrate (g)</label><br>
+
+    <input type="number" id="carbohydrate"><br>
+
+
+    <label>Protein (g)</label><br>
+
+    <input type="number" id="protein"><br>
+
+
+    <label>Fat (g)</label><br>
+
+    <input type="number" id="fat"><br>
+
+
+    <button type="button" onclick="calculateCalories()">
+
+        Calculate Calories
+
+    </button>
+
+
+    <h3>
+
+        Calories =
+        <span id="result">0</span>
+        kcal
+
+    </h3>
+
+</form>
+
+
+<p class="center">
+
+    <b>Developed by Team Argentina</b>
+
+</p>
+
+
+<footer>
+
+    <h3>FoodPedia</h3>
+
+    <p>Explore Food • Learn Nutrition • Eat Smart</p>
+
+    <p>© 2026 FoodPedia</p>
+
+</footer>
+
+
+<script>
+
+function showDetails(food)
+{
+
+    let details = "";
+
+
+    if(food == "apple")
+    {
+        details =
+        "Apple: Carbohydrate 14%, Protein 0.3%, Fat 0.2%, Moisture 86%.";
+    }
+
+    else if(food == "banana")
+    {
+        details =
+        "Banana: Carbohydrate 23%, Protein 1.1%, Fat 0.3%, Moisture 75%.";
+    }
+
+    else if(food == "milk")
+    {
+        details =
+        "Milk: Carbohydrate 5%, Protein 3.2%, Fat 3.3%, Moisture 88%.";
+    }
+
+    else if(food == "egg")
+    {
+        details =
+        "Egg: Carbohydrate 1%, Protein 13%, Fat 11%, Moisture 76%.";
+    }
+
+    else if(food == "rice")
+    {
+        details =
+        "Rice: Carbohydrate 28%, Protein 2.7%, Fat 0.3%, Moisture 68%.";
+    }
+
+else{
+    details=nothing
+}
+    document.getElementById("foodDetails").innerText = details;
+
+}
+
+
+function calculateCalories()
+{
+
+    let C = document.getElementById("carbohydrate").value;
+
+    let P = document.getElementById("protein").value;
+
+    let F = document.getElementById("fat").value;
+
+
+    C = Number(C);
+
+    P = Number(P);
+
+    F = Number(F);
+
+
+    let calories = (4 * C) + (4 * P) + (9 * F);
+
+
+    document.getElementById("result").innerText = calories;
+
+}
+
+</script>
+
+</body>
+
+</html>

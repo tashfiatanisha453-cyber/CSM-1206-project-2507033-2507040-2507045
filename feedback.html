@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>FoodPedia | Feedback</title>
+    
+    <link rel="shortcut icon" type="image/jpg" href="c:\Users\nafis\OneDrive\Attachments\download (1).jpg">
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color:white;
+            margin: 0;
+        }
+
+        header {
+            background-color: orange;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .menu {
+            background-color: darkorange;
+            text-align: center;
+            padding: 15px;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        .title {
+            text-align: center;
+            color: darkorange;
+            margin-top: 30px;
+        }
+
+        form {
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border: 1px solid orange;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        input, select, textarea {
+            width: 95%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        button {
+            background-color: orange;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid orange;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: orange;
+            color: white;
+        }
+
+        footer {
+            background-color: orange;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>🍏 FoodPedia</h1>
+
+    <p>Share Your Feedback</p>
+
+</header>
+
+
+<p class="menu">
+
+    <a href="index.html">Home</a> |
+
+    <a href="products.html">Products</a> |
+
+    <a href="login.html">Login</a> |
+
+    <a href="feedback.html">Feedback</a> |
+
+    <a href="about.html">About Us</a>
+
+</p>
+
+
+<h2 class="title">Feedback Form</h2>
+
+
+<form action="https://formspree.io/f/xzdoqwzl" method="post">
+
+    <label>Name:</label>
+
+    <input type="text" id="name" placeholder="tanshfia tanisha">
+
+
+    <label>Email:</label>
+
+    <input type="email" id="email" placeholder="e.g.tani@gmail.com">
+
+
+    <label>Favorite Food:</label>
+
+    <select id="food">
+
+        <option value="">Select Food</option>
+
+        <option>Apple</option>
+
+        <option>Banana</option>
+
+        <option>Milk</option>
+
+        <option>Egg</option>
+
+        <option>Rice</option>
+
+    </select>
+
+
+    <label>Rating:</label>
+
+    <select id="rating">
+
+        <option>Excellent</option>
+
+        <option>Good</option>
+
+        <option>Average</option>
+
+        <option>Poor</option>
+
+    </select>
+
+
+    <label>Message:</label>
+
+    <textarea id="message" rows="4"></textarea>
+
+
+    <br><br>
+
+
+    <button type="button" onclick="addFeedback()">
+
+        Submit Feedback
+
+    </button>
+
+</form>
+
+
+<h2 class="title">Submitted Feedback</h2>
+
+
+<table id="feedbackTable">
+
+    <tr>
+
+        <th>Name</th>
+
+        <th>Favorite Food</th>
+
+        <th>Rating</th>
+
+        <th>Message</th>
+
+    </tr>
+
+</table>
+
+
+<p style="text-align:center;">
+
+    <b>Developed by Team Argentina</b>
+
+</p>
+
+
+<footer>
+
+    <h3>FoodPedia</h3>
+
+    <p>Explore Food • Learn Nutrition • Eat Smart</p>
+
+    <p>© 2026 FoodPedia</p>
+
+</footer>
+
+
+<script>
+
+function addFeedback()
+{
+
+    let name =
+    document.getElementById("name").value;
+
+    let food =
+    document.getElementById("food").value;
+
+    let rating =
+    document.getElementById("rating").value;
+
+    let message =
+    document.getElementById("message").value;
+
+
+    if(name == "" || food == "" || message == "")
+    {
+        alert("Please fill all fields.");
+
+        return;
+    }
+
+
+    let table =
+    document.getElementById("feedbackTable");
+
+    let row = table.insertRow();
+
+
+    row.insertCell(0).innerHTML = name;
+
+    row.insertCell(1).innerHTML = food;
+
+    row.insertCell(2).innerHTML = rating;
+
+    row.insertCell(3).innerHTML = message;
+
+
+    document.getElementById("name").value = "";
+
+    document.getElementById("food").value = "";
+
+    document.getElementById("message").value = "";
+
+
+    alert("Feedback added successfully.");
+
+}
+
+</script>
+
+</body>
+
+</html>
